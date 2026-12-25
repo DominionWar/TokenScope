@@ -1,0 +1,75 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Metaspace",
+    "replacement": "▁",
+    "prepend_scheme": "always",
+    "split": true
+  },
+  "post_processor": null,
+  "decoder": {
+    "type": "Metaspace",
+    "replacement": "▁",
+    "prepend_scheme": "always",
+    "split": true
+  },
+  "model": {
+    "type": "Unigram",
+    "unk_id": 0,
+    "vocab": [
+      [
+        "<unk>",
+        0.0
+      ],
+      [
+        "▁",
+        -2.0
+      ],
+      [
+        "▁the",
+        -1.5
+      ],
+      [
+        "▁sea",
+        -2.5
+      ],
+      [
+        "s",
+        -3.0
+      ],
+      [
+        "▁s",
+        -3.1
+      ],
+      [
+        "ea",
+        -3.0
+      ],
+      [
+        "<0x0A>",
+        -9.0
+      ],
+      [
+        "e",
+        -4.0
+      ],
+      [
+        "a",
+        -4.0
+      ],
+      [
+        "t",
+        -4.0
+      ],
+      [
+        "h",
+        -4.0
+      ]
+    ],
+    "byte_fallback": false
+  }
+}
